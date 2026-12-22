@@ -15,7 +15,7 @@ CTO & Co-Founder at **[QuietRobot.ai](https://www.quietrobot.ai)** · Creator of
 | [vinpate/steward](https://github.com/vinpate/steward) | Read-only multi-agent PR and branch reviewer over sanitized checkouts, with Sentry incident response |
 | [vinpate/vinpatel-org](https://github.com/vinpate/vinpatel-org) | Single-binary Go site behind `mail@vinpatel.org` verifying live DNS/DMARC posture over Cloudflare Tunnel and Workers |
 | [Quiet-Robot/sandboxes-sdk](https://github.com/Quiet-Robot/sandboxes-sdk) | TypeScript, Python, CLI, and MCP SDKs for QuietRobot cloud sandboxes |
-| [Quiet-Robot/kip](https://github.com/Quiet-Robot/kip) | Open-source tooling from QuietRobot |
+| [Quiet-Robot/kip](https://github.com/Quiet-Robot/kip) | Local-first private AI assistant for small business documents, email, and records |
 | [Quiet-Robot/mail](https://github.com/Quiet-Robot/mail) | Email authentication DNS and MTA-STS configuration for `quietrobot.ai` |
 
 ## Background
